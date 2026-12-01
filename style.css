@@ -1,0 +1,81 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: 'Open Sans', Arial, sans-serif; }
+
+/* ================= PÁGINA DE BUSCA ================= */
+body.busca { background: #1a02a8; min-height: 100vh; padding: 24px; }
+.busca .painel { max-width: 1400px; margin: 0 auto; padding: 24px 32px; }
+.busca h1 { color: #e9d5ff; font-size: clamp(32px, 5vw, 56px); margin-bottom: 48px; }
+
+.busca .campo {
+    background: #331eb5; border-radius: 12px; height: clamp(90px, 14vh, 150px);
+    margin-bottom: 16px; display: flex; align-items: center; padding: 0 20px;
+}
+.busca .campo input,
+.busca .campo select {
+    width: 100%; background: transparent; border: 0; outline: 0;
+    color: #e9d5ff; font-size: clamp(20px, 2.4vw, 30px); font-family: inherit;
+    -moz-appearance: textfield;
+}
+.busca .campo select {
+    -webkit-appearance: none; appearance: none; cursor: pointer;
+    background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24' fill='none' stroke='%23e9d5ff' stroke-width='2'><path d='M6 9l6 6 6-6'/></svg>");
+    background-repeat: no-repeat; background-position: right 4px center;
+}
+.busca .campo input::-webkit-outer-spin-button,
+.busca .campo input::-webkit-inner-spin-button { -webkit-appearance: none; margin: 0; }
+.busca .campo input::placeholder { color: #e9d5ff; opacity: .9; }
+.busca .campo select option { color: #000; background: #fff; }
+.busca .campo:focus-within { outline: 2px solid #ae8cf2; }
+
+.busca .barra {
+    background: #e9d5ff; border-radius: 999px; padding: 14px;
+    display: flex; justify-content: space-between; gap: 12px; margin-top: 24px;
+}
+.busca .btn {
+    background: #ae8cf2; color: #fff; border: 0; border-radius: 999px;
+    padding: 16px 56px; font-size: 20px; font-weight: 700; cursor: pointer;
+    text-decoration: none; font-family: inherit; text-align: center;
+}
+.busca .btn:hover { background: #9a74e8; }
+.busca .alerta {
+    background: #ffd6d6; color: #8a0000; padding: 14px 20px;
+    border-radius: 10px; margin-bottom: 20px; word-break: break-word;
+}
+
+/* ================= PÁGINA DE RESULTADO ================= */
+body.resultado { background: #fff; color: #111; padding: 28px 48px 48px; }
+
+.topo { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 16px; }
+.titulo-pilula {
+    display: inline-block; border: 14px solid #1d4ed8; border-radius: 999px;
+    padding: 28px 110px; font-size: clamp(32px, 4vw, 56px); font-weight: 700;
+}
+.voltar {
+    background: #1d4ed8; color: #fff; padding: 14px 36px; border-radius: 999px;
+    text-decoration: none; font-weight: 700;
+}
+.voltar:hover { background: #1e40af; }
+
+.sub-info { margin: 18px 6px 0; font-size: 18px; color: #333; display: flex; gap: 22px; flex-wrap: wrap; }
+.sub-info span { color: #666; }
+
+.resumo { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 16px; margin-top: 26px; }
+.resumo .card { background: #f1f5ff; border-radius: 14px; padding: 16px 20px; }
+.resumo .card small { display: block; color: #55608a; font-size: 14px; }
+.resumo .card b { font-size: 32px; color: #1d2f8f; }
+
+.grade { display: flex; gap: 60px; margin-top: 30px; flex-wrap: wrap; }
+.grafico-box { flex: 1 1 440px; min-width: 300px; }
+.grafico-box h2 { text-align: center; font-weight: 400; font-size: clamp(24px, 2.6vw, 34px); margin-bottom: 14px; }
+.canvas-wrap { position: relative; height: 420px; }
+.media-sala { text-align: center; margin-top: 14px; font-size: 18px; color: #333; }
+.vazio { text-align: center; color: #888; padding: 80px 0; font-size: 20px; }
+
+.anotacao { margin-top: 36px; background: #f8f8fc; border-left: 6px solid #1d4ed8; border-radius: 8px; padding: 18px 22px; }
+.anotacao h3 { margin-bottom: 8px; color: #1d4ed8; }
+
+@media (max-width: 640px) {
+    body.resultado { padding: 20px 16px 40px; }
+    .titulo-pilula { padding: 18px 40px; border-width: 10px; }
+    .canvas-wrap { height: 320px; }
+}

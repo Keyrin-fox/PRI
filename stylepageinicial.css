@@ -1,0 +1,40 @@
+    .menu-btn {
+        display: flex;
+        align-items: flex-start;
+        width: 50%;
+        min-height: 110px;
+        background-color: #2f24c4;
+        color: #ffffff;
+        border: none;
+        border-radius: 3px;
+        padding: 9px;
+        margin-bottom: 9px;
+        font-size: 8px;
+        font-weight: bold;
+        text-align: left;
+        text-decoration: none;
+        cursor: pointer;
+        transition: background-color 0.2s ease;
+    }
+
+    .menu-btn:hover {
+        background-color: #3d30e0;
+    }
+
+h1, h2 {
+    text-align: center;
+}
+
+body {
+    background-color: #0088ff;
+}
+
+
+div{
+        background-color: #1c69c4;
+        color: #ffffff;
+        text-align: left;
+        padding: 14px 30px;
+        margin-top: 10px;
+        margin-bottom: 30px;
+    }
